@@ -39,6 +39,8 @@ export function parseConfig(
 	};
 }
 
+export const TEST_MODE_API_KEY = "sk_test_mode_for_local_testing_only";
+
 export function assertApiKey(
 	apiKey: string | undefined,
 ): asserts apiKey is string {

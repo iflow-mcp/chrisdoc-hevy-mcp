@@ -1,5 +1,5 @@
 {
-	"name": "hevy-mcp",
+	"name": "@iflow-mcp/chrisdoc_hevy-mcp",
 	"version": "1.19.12",
 	"main": "dist/index.mjs",
 	"module": "src/index.ts",
@@ -18,7 +18,7 @@
 	},
 	"homepage": "https://github.com/chrisdoc/hevy-mcp#readme",
 	"bin": {
-		"hevy-mcp": "dist/cli.mjs"
+		"iflow-mcp-chrisdoc-hevy-mcp": "dist/cli.mjs"
 	},
 	"scripts": {
 		"inspect": "pnpm run build && pnpm dlx @modelcontextprotocol/inspector@latest node --env-file .env dist/index.mjs",
